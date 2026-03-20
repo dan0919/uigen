@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev)",
+      "Bash(npm audit:*)",
+      "Bash(npm test:*)",
+      "Bash(claude mcp:*)",
+      "WebFetch(domain:localhost)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_wait_for",
+      "Bash(node:*)",
+      "Bash(grep -E \"^\\(rehype-stringify|rehype-sanitize|remark-gfm\\)$\")",
+      "Bash(npm install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,13 @@
+[    8049ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[    8082ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[    9071ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[    9074ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   10449ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   10453ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   36782ms] [ERROR] Access to XMLHttpRequest at 'https://translate-pa.googleapis.com/v1/translateHtml' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://localhost:3000/:0
+[   36783ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://translate-pa.googleapis.com/v1/translateHtml:0
+[   36783ms] Error: Rd
+    at _.Ti.eval [as h] (eval at xhr.onreadystatechange (:1:1), <anonymous>:752:99)
+    at Vi (eval at xhr.onreadystatechange (:1:1), <anonymous>:35:40)
+    at _.Xi.throw (eval at xhr.onreadystatechange (:1:1), <anonymous>:36:191)
+    at c (eval at xhr.onreadystatechange (:1:1), <anonymous>:36:369)
